@@ -4,9 +4,6 @@ def play_on():
     username = input("Enter your Username here : ")
     game_list = ["Rock", "Paper", "Scissors"]
     while True :
-        username = input("Enter your Username here : ")
-        game_list = ["Rock", "Paper", "Scissors"]
-
         user_choice = input("Choose your choice: ").capitalize()
         random_choice = random.choice(game_list)
 
